@@ -9,7 +9,7 @@
   "scope": "/sevin-photo-studio/",
   "display": "standalone",
   "background_color": "#f6f3ec",
-  "theme_color": "#202820",
+  "theme_color": "#2e242b",
   "prefer_related_applications": false,
   "categories": [
     "photography",
